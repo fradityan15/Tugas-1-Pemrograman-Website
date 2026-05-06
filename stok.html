@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SITTA - Stok</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-shell" onload="loadDataStok()">
+    <header>
+        <div class="logo-container">
+            <h1>Informasi Stok</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="dashboard.html">Kembali</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="dashboard-content">
+        <section class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Cover</th>
+                        <th>Kode</th>
+                        <th>Nama Barang</th>
+                        <th>Stok</th>
+                    </tr>
+                </thead>
+                <tbody id="stokBody"></tbody>
+            </table>
+
+            <div class="input-group" style="justify-content:flex-end; margin-top:24px;">
+                <button type="button" class="btn-primary" onclick="tambahStokManual()">Tambah Baris Baru</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
